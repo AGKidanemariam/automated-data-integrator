@@ -1,10 +1,11 @@
 [project]
 name = "automated-data-integrator"
 version = "0.1.0"
-description = "Add your description here"
+description = "An ETL pipeline for MACS"
 readme = "README.md"
 authors = [
-    { name = "AGKidanemariam", email = "52424923+AGKidanemariam@users.noreply.github.com" }
+    { name = "AGKidanemariam", email = "52424923+AGKidanemariam@users.noreply.github.com" },
+    { name = "Gabriel Mendieta", email = "gmendieta4109@gmail.com" }
 ]
 requires-python = ">=3.14"
 dependencies = []
