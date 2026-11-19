@@ -1,0 +1,62 @@
+# Environment variables and secrets
+
+.env
+
+# Python-generated files
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+
+# Python virtual environments
+
+venv/
+.venv/
+env/
+
+
+# Runtime logs
+
+logs/
+*.log
+
+
+# Pipeline input and output data
+
+data/raw_zips/
+data/extracted/
+data/archive/
+data/rejected/
+data/staged/
+data/processed/
+
+# Pipeline-generated metadata
+
+metadata/
+
+
+# Temporary data-processing files
+# 
+
+*.tmp
+*.temp
+
+
+# Operating-system files
+
+.DS_Store
+Thumbs.db
+
+
+# VS Code local settings
+
+.vscode/
+
+
+# Testing and Python tooling caches
+
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
